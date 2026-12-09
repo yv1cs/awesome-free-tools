@@ -174,6 +174,7 @@
 
 | Tool | Description |
 |------|-------------|
+| [Device Tool Shed Dead Pixel Test](https://devicetoolshed.com/dead-pixel-test/) | Display solid colors to check a screen for dead or stuck pixels. |
 | [Temp Mail](https://temp-mail.org) | Instant disposable email address. No sign-up needed. |
 | [PDF24](https://tools.pdf24.org) | 25+ PDF tools — compress, merge, split, convert, sign — all free. |
 | [WeTransfer Free](https://wetransfer.com) | Send files up to 2GB to anyone for free. No account needed. |
