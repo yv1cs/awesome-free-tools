@@ -61,6 +61,7 @@
 | Tool | Description |
 |------|-------------|
 | [Photopea](https://photopea.com) | Full Photoshop clone in your browser. Opens PSD, AI, XD files. No install needed. |
+| [Photo Tool Shed](https://phototoolshed.com/) | Free browser tools to resize, compress, crop and convert images locally. No account. |
 | [Remove.bg](https://remove.bg) | Remove image backgrounds in seconds with one click. |
 | [Cleanup.pictures](https://cleanup.pictures) | Remove objects, people, watermarks from photos using AI. |
 | [Squoosh](https://squoosh.app) | Google's image compression tool. Runs locally in browser, no upload. |
