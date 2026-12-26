@@ -143,6 +143,7 @@
 | [Honey](https://joinhoney.com) | Browser extension that automatically finds and applies coupon codes at checkout. |
 | [CamelCamelCamel](https://camelcamelcamel.com) | Shows full price history of any Amazon product. |
 | [DealNews](https://dealnews.com) | Editors curate only the genuinely best deals online. |
+| [Shuka Planet](https://shukaplanet.com/en/) | Compares AI subscription prices (ChatGPT Plus, Claude, Gemini) across sellers with a free public JSON API. Self-submitted by the operator, who also sells subscriptions (own Plus ¥118/mo, labeled as self-operated). |
 | [Rakuten](https://rakuten.com) | Get cashback on purchases at thousands of stores. Pays out quarterly. |
 
 ---
