@@ -105,6 +105,7 @@
 
 | Tool | Description |
 |------|-------------|
+| [Sofia](https://www.sofia-post.com/en) | Draft captions from photos and schedule social posts from WhatsApp. |
 | [Suno](https://suno.ai) | Generate a full song with vocals and instruments from a text description. |
 | [Kling AI](https://klingai.com) | Generate realistic AI videos from text or images. |
 | [Perplexity](https://perplexity.ai) | AI that searches the web in real time and cites sources. |
