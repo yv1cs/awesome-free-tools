@@ -200,6 +200,7 @@
 | [CapCut Web](https://capcut.com) | Free browser-based editor with auto-captions, AI tools, templates. |
 | [Descript Free](https://descript.com) | Edit video by editing the transcript. 1 hour/month free. |
 | [Handbrake](https://handbrake.fr) | Convert any video file to any format. Open source, no watermarks. |
+| [TwitterGIF](https://twittergif.com/) | Turn a short segment of a public X video into a GIF without screen recording. Free exports are watermarked. |
 
 ---
 
